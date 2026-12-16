@@ -2,7 +2,7 @@ module github.com/grafana/xk6-sql-driver-postgres
 
 go 1.26.0
 
-toolchain go1.26.11
+toolchain go1.26.12
 
 require (
 	github.com/grafana/xk6-sql v1.2.4
